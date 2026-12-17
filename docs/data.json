@@ -1,41 +1,41 @@
 {
- "actualizado": "2026-12-16T19:39:19.738783-03:00",
+ "actualizado": "2026-12-16T23:51:48.642214-03:00",
  "apuesta": {
-  "kn": 3,
-  "lo": 1,
-  "hi": 4,
-  "desde": "2026-12-16T20:00:00-03:00",
-  "hasta": "2026-12-16T20:00:00-03:00"
+  "kn": 0,
+  "lo": -2,
+  "hi": 2,
+  "desde": "2026-12-17T08:00:00-03:00",
+  "hasta": "2026-12-17T11:00:00-03:00"
  },
  "prob_se": 5,
  "fuentes": [
   {
    "n": "Club Náutico (Windguru)",
-   "ok": true,
-   "txt": "19:35",
-   "t": "2026-12-16T19:35:00-03:00",
+   "ok": false,
+   "txt": "sin datos",
+   "t": null,
    "d": ""
   },
   {
    "n": "Pilote Norden (CARP)",
-   "ok": false,
-   "txt": "sin datos",
-   "t": null,
+   "ok": true,
+   "txt": "23:48",
+   "t": "2026-12-16T23:48:00-03:00",
    "d": "publica con ~1,5 h de demora"
   },
   {
    "n": "AySA Palermo",
-   "ok": true,
-   "txt": "19:00",
-   "t": "2026-12-16T19:00:00-03:00",
+   "ok": false,
+   "txt": "20:00",
+   "t": "2026-12-16T20:00:00-03:00",
    "d": ""
   },
   {
    "n": "Windguru GFS 13 km",
-   "ok": true,
-   "txt": "19:39",
-   "t": "2026-12-16T19:39:19.738783-03:00",
-   "d": "corrida 2026121612"
+   "ok": false,
+   "txt": "sin datos",
+   "t": null,
+   "d": null
   }
  ]
 }
